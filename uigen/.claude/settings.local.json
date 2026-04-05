@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(brew upgrade:*)",
+      "Bash(npm ls:*)",
+      "Bash(grep:*)",
+      "Bash(npm install:*)",
+      "Bash(open:*)",
+      "Bash(npm --version)",
+      "Bash(npm view:*)"
+    ]
+  }
+}
